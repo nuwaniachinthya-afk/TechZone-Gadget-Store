@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TechZone Gadget Store</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav {
+    background: #444;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: Yellow;
+}
+
+.container {
+    padding: 20px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.card {
+    background: lightblue;
+    width: 30%;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+}
+
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+.price {
+    color: green;
+    font-weight: bold;
+}
+
+.availability {
+    color: blue;
+}
+
+.offer {
+    background: #fff176;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>TechZone Gadget Store</h1>
+<p>Your One-Stop Shop for Latest Electronics</p>
+</header>
+
+<nav>
+<a href="#smartphones">Smartphones</a>
+<a href="#laptops">Laptops</a>
+<a href="#audio">Audio & Headphones</a>
+<a href="#smartwatch">Smartwatches</a>
+<a href="#gaming">Gaming Accessories </a>
+</nav>
+
+<div class="container">
+
+<div class="offer">
+<h2><p style="color:red;"><b>Special Offers & New Arrivals</b></p></h2>
+<p>✔ <b>10% off on Smartphones</b></p>
+<p>✔ <b>Free Headphones with selected Laptops</b></p>
+<p>✔ <b>New Smartwatches just arrived!</b></p>
+</div>
+
+<!-- Smartphones -->
+<h2 id="smartphones">📱 Smartphones</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://xmobile.lk/wp-content/uploads/2023/09/Apple-iPhone-14-128GB-1.png" alt="iphone 14">
+<h3>iPhone 14</h3>
+<p><b>Latest Apple smartphone with A15 chip</b></p>
+<p class="price">Rs.299,700</p>
+<p class="availability">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://xmobile.lk/wp-content/uploads/2023/09/1-5.jpg" alt="Samsung Galaxy S23">
+<h3>Samsung Galaxy S23</h3>
+<p><b>High-performance Android flagship</b></p>
+<p class="price">Rs.255,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://xmobile.lk/wp-content/uploads/2023/10/Redmi-Note-12-3.png" alt="Redmi Note 12">
+<h3>Redmi Note 12</h3>
+<p><b>Affordable smartphone</b></p>
+<p class="price">Rs.75,000</p>
+<p class="availability">Low Stock</p>
+</div>
+
+</div>
+
+<!-- Laptops -->
+<h2 id="laptops">💻 Laptops</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://www.hoxtonmacs.co.uk/cdn/shop/files/apple-macbook-air-13-inch-macbook-air-13-inch-m2-midnight-2022-excellent-46784112591164.jpg?v=1763977480&width=1080" alt="MacBook Air M2">
+<h3>MacBook Air M2</h3>
+<p><b>Lightweight and powerful</b></p>
+<p class="price">Rs.360,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/61QF9GA62XL._AC_SX466_.jpg" alt="Dell Inspiron">
+<h3>Dell Inspiron 15</h3>
+<p><b>Reliable everyday laptop</b></p>
+<p class="price">Rs.225,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/81LaRDm7leL._AC_SX466_.jpg" alt="HP Pavilion">
+<h3>HP Pavilion</h3>
+<p><b>Perfect for students</b></p>
+<p class="price">Rs.204,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+</div>
+
+<!-- Audio -->
+<h2 id="audio">🎧 Audio & Headphones</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://xmobile.lk/wp-content/uploads/2024/06/JBL-Live-670NC-Black.jpg" alt="JBL Headphones">
+<h3>JBL Headphones</h3>
+<p><b>Deep bass sound</b></p>
+<p class="price">Rs.36,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://www.soundphilereview.com/wp-content/uploads/2022/11/Sony-WH1000XM5-review.jpg" alt="Sony WH-1000XM5">
+<h3>Sony WH-1000XM5</h3>
+<p><b>Noise cancelling</b></p>
+<p class="price">Rs.105,000</p>
+<p class="availability">Low Stock</p>
+</div>
+
+<div class="card">
+<img src="https://www.shopyvision.com/wp-content/uploads/2025/12/boAt-Airdopes-219-Wireless-Earbuds.jpg" alt="Boat Earbuds">
+<h3>Boat Earbuds</h3>
+<p><b>Wireless earbuds</b></p>
+<p class="price">Rs.18,000</p>
+<p class="availability">Out of Stock</p>
+</div>
+
+</div>
+
+<!-- Smartwatches -->
+<h2 id="smartwatch">⌚ Smartwatches</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://www.apple.com/newsroom/images/product/watch/standard/Apple-Watch-S8-Nike-7up-hero-220907_big.jpg.large_2x.jpg" alt="Apple Watch Series 8">
+<h3>Apple Watch Series 8</h3>
+<p><b>Health tracking</b></p>
+<p class="price">Rs.120,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://celltronics.lk/wp-content/uploads/2022/08/161510-smartwatches-news-feature-samsung-galaxy-watch-5-and-watch-5-pro-release-date-specs-features-image1-mwvwxnhdtc.jpg" alt="Samsung Galaxy Watch">
+<h3>Samsung Galaxy Watch</h3>
+<p><b>Stylish smartwatch</b></p>
+<p class="price">Rs.84,000</p>
+<p class="availability">Available</p>
+</div>
+
+<div class="card">
+<img src="https://www.techreviewer.de/wp-content/uploads/2019/12/amazfit-gts-smartwatch_amoled-1280x735.jpg.webp" alt="Amazfit GTS">
+<h3>Amazfit GTS</h3>
+<p><b>Fitness smartwatch</b></p>
+<p class="price">Rs.45,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+</div>
+
+<!-- Gaming -->
+<h2 id="gaming">🎮 Gaming Accessories</h2>
+<div class="products">
+
+<div class="card">
+<img src="https://i5.walmartimages.com/seo/Redragon-Impact-Elite-M913-RGB-USB-2-4G-Wireless-Gaming-Mouse-16000-DPI-16-Buttons-Programmable-Ergonomic-Mouse-PC-for-Gamers_8e00332e-be17-4ee2-a095-5e7a2bd5a6f8.fe471de95036b0486e7afb1f10f60f01.jpeg" alt="Gaming Mouse">
+<h3>Gaming Mouse</h3>
+<p><b>RGB mouse</b></p>
+<p class="price">Rs.13,500</p>
+<p class="availability">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://thegadgetflow.com/wp-content/uploads/2021/05/Top-5-mechanical-keyboards-for-your-workspace-blog-featured-1200x675.jpeg" alt="Mechanical Keyboard">
+<h3>Mechanical Keyboard</h3>
+<p><b>RGB keyboard</b></p>
+<p class="price">Rs.27,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/41EXlo59W9L.jpg" alt="Gaming Headset">
+<h3>Gaming Headset</h3>
+<p><b>Surround sound</b></p>
+<p class="price">Rs.21,000</p>
+<p class="availability">In Stock</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 TechZone Gadget Store</p>
+<p>Contact Us : 074 2264255</p>
+<p>techzone@gmail.com</p>
+</footer>
+
+</body>
+</html>
